@@ -1,0 +1,50 @@
+cv:
+  name: Ronnakorn Lugsamipichate
+  location: Bangkok, Thailand
+  email: ron.lugsami@gmail.com
+  phone: +6698-906-0505
+  social_networks:
+    - network: LinkedIn
+      username: ronlug
+    - network: GitHub
+      username: ronlug 
+  sections:
+    About Me:
+      - I'm Au Newly Graduated Computer Engineering Student from KMUTT.
+      - Have experienced with web-development, game development, data science, and basic dev-ops concepts
+      - Interested in picking a Data science, data analytics position or similar position
+    education:
+      - institution: King Mongkut’s University of Technology Thonburi (KMUTT)
+        area: Computer Engineering
+        degree: BS
+        location: Bangkok, Thailand
+        start_date: 2020
+        end_date: 2024
+    Experience:       
+      - company: University Of Bremen
+        position: Summer Intern
+        location: Bremen, Germany
+        start_date: 2024-06
+        end_date: 2024-08
+        highlights:
+          - Create a software for reconstructing 3D object for 3D printing
+          - Wrote the Documentation about the software
+    Projects:       
+      - name: Zenless Zone Zero Wiki
+        date: 2025
+        summary: Visuzlize character build, damage and other value output.
+      - name: Visualize Goverment Achievement Using Text analytic
+        date: 2025
+      - name: Reconstruct 3D scene using 3DGS
+        date: 2024
+      - name: Task Manager Web-Application
+        date: 2023
+    Activities:
+      - name: Depa Game Development
+        date: 2023
+      - name: KMUTT Comcamp
+        date: 2021-09
+        summary: This is a summary of the project.
+        highlights:
+          - Developed a web application with **React** and **Django**.
+          - Implemented a **RESTful API**
