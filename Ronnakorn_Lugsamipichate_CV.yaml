@@ -11,8 +11,7 @@ cv:
   sections:
     About Me:
       - I'm Au Newly Graduated Computer Engineering Student from KMUTT.
-      - Have experienced with web-development, game development, data science, and basic dev-ops concepts
-      - Interested in picking a Data science, data analytics position or similar position
+      - I have experienced with web-development, game development, data science, and basic dev-ops concepts
     education:
       - institution: King Mongkut’s University of Technology Thonburi (KMUTT)
         area: Computer Engineering
@@ -27,24 +26,47 @@ cv:
         start_date: 2024-06
         end_date: 2024-08
         highlights:
-          - Create a software for reconstructing 3D object for 3D printing
-          - Wrote the Documentation about the software
+          - Create a software for reconstructing 3D human for 3D printing
+          - Utilized PiFuHD model for single image human reconstruction
+          - Documented the reconstrution process and the reproducing process
     Projects:       
       - name: Zenless Zone Zero Wiki
         date: 2025
         summary: Visuzlize character build, damage and other value output.
+        highlights:
+          - Draft the calculation in Googlesheet
+          - Create WebUI and Deploy it with docker
+          - Estimate damage and buff on each character depends on gear and teammates
       - name: Visualize Goverment Achievement Using Text analytic
         date: 2025
+        summary: Visualize
+        highlights:
+          - Analyze the progess trend and insights in Cabinet meeting synopsis documents
+          - share the analysis on Medium
       - name: Reconstruct 3D scene using 3DGS
         date: 2024
-      - name: Task Manager Web-Application
-        date: 2023
+        highlights:
+          - Develop CLI application for preprocess images and video before 3d reconstructing
+          - Utilized multiple approaches in 3DGS method
+          - Document the reconstruciton process
+          - Fine-tuned the model with the help of WANDB
     Activities:
-      - name: Depa Game Development
+      - name: Depa Game Development 2023
         date: 2023
+        summary: Paticipate in Depa Game Accelerator program Batch 3 (Amateur)
+        highlights:
+          - Lead team to top 10 team from more than 200 participants
+          - Design gameplay
+          - Create game prototype using Unity game engine
+          - Develop web site for promote video game using vanila JS
       - name: KMUTT Comcamp
-        date: 2021-09
+        date: 2021
         summary: This is a summary of the project.
         highlights:
-          - Developed a web application with **React** and **Django**.
-          - Implemented a **RESTful API**
+          - Instruct Lecture in Basic C programming for first year student
+          - Prepare the lecture and assignments for the lecture
+    Skills:
+      - label: Programming
+        details: Python, Javascript, C, C#, HTML, CSS
+      - label: Language
+        details: English (intermediate), Thai (native)
